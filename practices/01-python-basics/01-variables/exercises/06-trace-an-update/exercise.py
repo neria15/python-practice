@@ -4,7 +4,9 @@
 
 
 def main():
-    raise NotImplementedError
+    score = 10
+    score += 5
+    print(score)
 
 
 if __name__ == "__main__":

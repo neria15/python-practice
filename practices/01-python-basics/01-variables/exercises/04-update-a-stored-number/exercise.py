@@ -4,8 +4,9 @@
 
 
 def main():
-    raise NotImplementedError
-
+    score = int(input())
+    score += 5
+    print(score)
 
 if __name__ == "__main__":
     main()

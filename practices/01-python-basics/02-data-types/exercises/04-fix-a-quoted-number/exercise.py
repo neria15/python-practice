@@ -4,8 +4,9 @@
 
 
 def main():
-    raise NotImplementedError
-
+    count = "3"
+    print(int(count) + 1)
+    
 
 if __name__ == "__main__":
     main()

@@ -4,8 +4,11 @@
 
 
 def main():
-    raise NotImplementedError
-
+    age = int(input())
+    while age < 0:
+        age = int(input())
+    age += 1
+    print(age)
 
 if __name__ == "__main__":
     main()

@@ -8,11 +8,9 @@
 
 
 def main():
-    # STUDENT CODE — START
-    # Write the trace for age 17 here.
-    raise NotImplementedError
-    # STUDENT CODE — END
-
+    age = 17
+    next_age = age + 1
+    print(next_age)
 
 if __name__ == "__main__":
     main()

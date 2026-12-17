@@ -4,7 +4,14 @@
 
 
 def main():
-    raise NotImplementedError
+    whole = 17
+    price = 3.5
+    name = "Ada"
+    ready = True
+    print(whole)
+    print(price)
+    print(name)
+    print(ready)
 
 
 if __name__ == "__main__":

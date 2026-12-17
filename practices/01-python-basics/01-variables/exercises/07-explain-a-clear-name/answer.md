@@ -1,7 +1,6 @@
 # Explanation
 
 Answer:
+score name is clearer. Because score represents the best way as a variable. 
 
-Write your explanation here.
 
-Use short sentences.

@@ -4,8 +4,8 @@
 
 
 def main():
-    raise NotImplementedError
-
+    print("Ada")
+    print("Noa")
 
 if __name__ == "__main__":
     main()
