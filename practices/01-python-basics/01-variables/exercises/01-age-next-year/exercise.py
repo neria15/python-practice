@@ -7,8 +7,7 @@ def main():
     age = int(input())
     while age < 0:
         age = int(input())
-    age += 1
-    print(age)
+    print(age+1)
 
 if __name__ == "__main__":
     main()
